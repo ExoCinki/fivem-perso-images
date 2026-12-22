@@ -1,2 +1,8 @@
-# Suivi de l'outil de photos, propre à cette machine
-/clothes/state.json
+# Dépôt public : tout est refusé, sauf les images WebP et les fichiers du dépôt
+*
+!*/
+!*.webp
+!/.gitignore
+!/.nojekyll
+!/README.md
+!.gitkeep
